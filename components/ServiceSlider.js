@@ -14,7 +14,7 @@ const serviceData = [
     icon: <RxCrop />,
     title: "Branding",
     description:
-      "Viso construir uma identidade única e consistente para uma marca ou empresa..",
+      "Viso construir uma identidade única e consistente para uma marca ou empresa.",
   },
   {
     icon: <RxPencil2 />,
@@ -31,7 +31,7 @@ const serviceData = [
     icon: <RxReader />,
     title: "Copywriting",
     description:
-      "Criação de textos persuasivos e eficazes que informam e levam aações desejadas",
+      "Criação de textos persuasivos e eficazes que informam e levam ações desejadas.",
   },
   {
     icon: <RxRocket />,

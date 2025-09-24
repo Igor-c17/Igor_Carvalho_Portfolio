@@ -28,9 +28,7 @@ const Socials = () => {
         <RiYoutubeLine />
       </Links>
       <Links
-        href={
-          "https://www.linkedin.com/in/igor-cau%C3%A3-carvalho-reis-3336aa241/"
-        }
+        href={"https://www.linkedin.com/in/igorcarvalhofs/"}
         className="hover:text-accent transition-all duration-300"
         target="blank"
       >

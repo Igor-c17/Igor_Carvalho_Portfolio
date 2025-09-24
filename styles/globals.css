@@ -63,9 +63,9 @@
     bottom: 25px;
   }
 }
-@media (max-width: 1500px) {
- #__next > div > div.h-full > div.h-full.bg-primary\/30.py-32.text-center.xl\:text-left > div.hidden.xl\:flex.top-\[70px\].absolute.bottom-0.-left-\[340px\] > div > img {
-  display: none;
+@media (max-width: 1400px) {
+ #__next > div > div.h-full > div.h-full.bg-primary\/30.py-32.text-center.xl\:text-left > div.hidden.xl\:flex.top-\[70px\].absolute.bottom-0.-left-\[440px\] > div > img {
+    display: none;
   }
 }
 }

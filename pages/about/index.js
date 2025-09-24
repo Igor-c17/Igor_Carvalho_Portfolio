@@ -83,7 +83,7 @@ const About = () => {
         initial="hidden"
         animate="show"
         exit="hidden"
-        className="hidden xl:flex top-[70px] absolute bottom-0 -left-[340px]"
+        className="hidden xl:flex top-[70px] absolute bottom-0 -left-[440px]"
       >
         <Avatar />
       </motion.div>
@@ -107,7 +107,7 @@ const About = () => {
             exit="hidden"
             className="max-w-[500px] mx-auto xl:mx-0 mb-6 xl:mb-12 px-2 xl:px-0"
           >
-            Há um ano, iniciei meus estudos em programação com o objetivo de me
+            Há dois anos, iniciei meus estudos em programação com o objetivo de me
             tornar desenvolvedor. Desde então, dediquei-me a projetos pessoais,
             participei ativamente de hackathons e, atualmente, busco aprimorar
             minhas habilidades e expandir meus conhecimentos no campo da
@@ -125,7 +125,7 @@ const About = () => {
               {/* experience */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={1} duration={5} /> +
+                  <CountUp start={0} end={2} duration={5} /> +
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
                   Anos de Experiência
@@ -134,7 +134,7 @@ const About = () => {
               {/* finished projects */}
               <div className="relative flex-1 after:w-[1px] after:h-full after:bg-white/10 after:absolute after:top-0 after:right-0">
                 <div className="text-2xl xl:text-4xl font-extrabold text-accent mb-2">
-                  <CountUp start={0} end={14} duration={5} /> +
+                  <CountUp start={0} end={52} duration={5} /> +
                 </div>
                 <div className="text-xs uppercase tracking-[1px] leading-[1.4] max-w-[100px]">
                   Projetos Finalizados

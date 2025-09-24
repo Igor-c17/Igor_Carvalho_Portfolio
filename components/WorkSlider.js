@@ -7,43 +7,51 @@ const workSlides = {
     {
       images: [
         {
-          title: "Calculadora JavaScript",
-          path: "/Projeto2.jpg",
+          title: "Conversor de Moedas",
+          path: "/conversor-de-moedas.png",
+          url: "https://conversor-de-moedas-rho-one.vercel.app/",
         },
         {
-          title: "Relogio Dinâmico",
-          path: "/projeto1.jpg",
+          title: "Barra Dinamica",
+          path: "/barra-dinamica.png",
+          url: "https://barra-din-mica.vercel.app/",
         },
         {
-          title: "Clima",
-          path: "/projeto3.jpg",
+          title: "Chatbot com Gemini API",
+          path: "/chatbot.png",
+          url: "https://chatbot-com-google-gemini-api.vercel.app/",
         },
-        /* {
-          title: "title",
-          path: "/thumb4.jpg",
-        },*/
+        {
+          title: "Gerador de Senhas",
+          path: "/gerador-de-senha.png",
+          url: "https://pass-generator-eight-peach.vercel.app/",
+        },
       ],
     },
-    /* {
+    {
       images: [
         {
-          title: "title",
-          path: "/thumb4.jpg",
+          title: "Contador de Informações",
+          path: "/contador-de-informações.app.png",
+          url: "https://contador-de-informa-es-de-site.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb1.jpg",
+          title: "Contador Simples",
+          path: "/contador-simples.png",
+          url: "https://contador-two-silk.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb2.jpg",
+          title: "Gerador de Cores Gradiente",
+          path: "/gerador-de-cores.png",
+          url: "https://gerador-de-cores-gradientes.vercel.app/",
         },
         {
-          title: "title",
-          path: "/thumb3.jpg",
+          title: "Card Slider",
+          path: "/card-slider.png",
+          url: "https://card-slider-kappa.vercel.app/",
         },
       ],
-    },*/
+    },
   ],
 };
 
@@ -72,7 +80,7 @@ const WorkSlider = () => {
         clickable: true,
       }}
       modules={[Pagination]}
-      className="h-[280px] sm:h-[480px]"
+      className="h-[280px] sm:h-[430px]"
     >
       {workSlides.slides.map((slide, index) => {
         return (
@@ -87,8 +95,8 @@ const WorkSlider = () => {
                     <div className="flex items-center justify-center relative overflow-hidden group">
                       {/* image */}
                       <Links
-                        href={"https://calculadora-func-js.netlify.app/"}
-                        target="blank"
+                        href={image.url}
+                        target="_blank"
                         className="hover:text-accent transition-all duration-300"
                       >
                         <Image
@@ -97,11 +105,12 @@ const WorkSlider = () => {
                           height={300}
                           alt={image.title}
                           style={{ borderRadius: "5px" }}
+                          className="w-full h-auto"
                         />
-                      </Links>
 
-                      {/* overlay gradient */}
-                      <div className="absolute inset-0 bg-gradient-to-l from-transparent via-[#e838cc] to-[#4a22bd] opacity-0 group-hover:opacity-80 transition-all duration-700"></div>
+                        {/* overlay gradient */}
+                        <div className="absolute inset-0 bg-gradient-to-l from-transparent via-[#e838cc] to-[#4a22bd] opacity-0 group-hover:opacity-80 transition-all duration-700"></div>
+                      </Links>
                       {/* title */}
                       <div className="absolute bottom-0 translate-y-full group-hover:-translate-y-10 group-hover:xl-translate-y-20 transition-all duration-300">
                         <div className="flex items-center gap-x-2 text-[13px] tracking [0.2em]">
